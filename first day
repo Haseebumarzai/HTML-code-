@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Page</title>
+  </head>
+  <body>
+    <h1>First Day on GitHub</h1>
+    <p>This is a plain paragraph of text.</p>
+    <ul>
+      <li>Learned how to create a file</li>
+      <li>Learned how to use tags</li>
+      <li>Uploaded to GitHub</li>
+    </ul>
+  </body>
+</html>
